@@ -1,0 +1,14 @@
+D:\Estudos C#\TP2\bin\Debug\net8.0\TP2.exe
+D:\Estudos C#\TP2\bin\Debug\net8.0\TP2.deps.json
+D:\Estudos C#\TP2\bin\Debug\net8.0\TP2.runtimeconfig.json
+D:\Estudos C#\TP2\bin\Debug\net8.0\TP2.dll
+D:\Estudos C#\TP2\bin\Debug\net8.0\TP2.pdb
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.AssemblyInfoInputs.cache
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.AssemblyInfo.cs
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.csproj.CoreCompileInputs.cache
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.dll
+D:\Estudos C#\TP2\obj\Debug\net8.0\refint\TP2.dll
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.pdb
+D:\Estudos C#\TP2\obj\Debug\net8.0\TP2.genruntimeconfig.cache
+D:\Estudos C#\TP2\obj\Debug\net8.0\ref\TP2.dll

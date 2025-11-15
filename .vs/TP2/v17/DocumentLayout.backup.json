@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Estudos C#\\TP2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3534488-FF50-487F-B68E-B15C6FABC6B6}|TP2.csproj|d:\\estudos c#\\tp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3534488-FF50-487F-B68E-B15C6FABC6B6}|TP2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3534488-FF50-487F-B68E-B15C6FABC6B6}|TP2.csproj|d:\\estudos c#\\tp2\\exercicio02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3534488-FF50-487F-B68E-B15C6FABC6B6}|TP2.csproj|solutionrelative:exercicio02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3534488-FF50-487F-B68E-B15C6FABC6B6}|TP2.csproj|d:\\estudos c#\\tp2\\exercicio12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3534488-FF50-487F-B68E-B15C6FABC6B6}|TP2.csproj|solutionrelative:exercicio12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Exercicio02.cs",
+              "DocumentMoniker": "D:\\Estudos C#\\TP2\\Exercicio02.cs",
+              "RelativeDocumentMoniker": "Exercicio02.cs",
+              "ToolTip": "D:\\Estudos C#\\TP2\\Exercicio02.cs",
+              "RelativeToolTip": "Exercicio02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T23:03:18.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Exercicio12.cs",
+              "DocumentMoniker": "D:\\Estudos C#\\TP2\\Exercicio12.cs",
+              "RelativeDocumentMoniker": "Exercicio12.cs",
+              "ToolTip": "D:\\Estudos C#\\TP2\\Exercicio12.cs*",
+              "RelativeToolTip": "Exercicio12.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T23:02:14.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Estudos C#\\TP2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Estudos C#\\TP2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T23:07:30.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
